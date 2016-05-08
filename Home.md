@@ -4,7 +4,8 @@
      1.  Originally going to be based off of the game "Dots and Boxes" 
             but because we had limited time, we changed our project to a connect four.
      2.  We wanted to have working code before our presentation so we 
-            went from a 4x4 to a 3x3 and created a Tic-Tac-Toe functionality within our Connect Four game.
+            went from a 4x4 to a 3x3 and created a Tic-Tac-Toe functionality 
+            within our Connect Four game.
 
 ### **Data Structure we used:**
      1.  Used an ArrayList to compare which player had chosen which position
